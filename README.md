@@ -19,6 +19,36 @@ The scientific bet: train an SAE on internal activations elicited by “greatnes
 
 ---
 
+## Upcoming: Data Curation (Apr 8-12)
+
+This week focuses on expanding the data corpus beyond the initial Carnegie autobiography. I'll curate a "greatness-dense" dataset from primary sources of 15 exceptional historical and contemporary figures I will call "characters." These characters represent diverse domains of human achievement, providing rich text for training sparse autoencoders on greatness representations.
+
+**Core Characters:**
+- Winston Churchill
+- Thomas Jefferson
+- George Washington
+- Leo Tolstoy
+- Voltaire
+- Charles Darwin
+- Mahatma Gandhi
+- Ralph Waldo Emerson
+- Samuel Pepys
+- Eleanor Roosevelt
+- Warren Buffett
+- Ulysses S. Grant
+- Benjamin Franklin
+- Oprah Winfrey
+- Naval Ravikant
+
+**Plan:**
+- Develop a scraper script (`src/data_scraper.py`) to download top 3 primary sources per character (45 total) from public-domain archives like Project Gutenberg and Archive.org.
+- Handle manual collection for licensed or modern sources (e.g., Buffett letters, Oprah transcripts).
+- Store raw text directly to my external hard drive with metadata tracking.
+- Validate integrity and estimate ~50GB total corpus.
+- Output: cleaned and tokenized chunks ready for activation harvesting.
+
+---
+
 ## Planned pipeline (five chunks)
 
 Work is intended to proceed **chunk by chunk** with validation before scaling on GPU.
